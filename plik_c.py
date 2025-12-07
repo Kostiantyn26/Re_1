@@ -1,1 +1,1 @@
-echo "const zmiennaC = 0;"
+const zmiennaC = 10;
